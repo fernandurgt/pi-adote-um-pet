@@ -1,0 +1,116 @@
+
+.conteudo-adocao {
+    display: flex;
+    gap: 30px; /* Espaçamento entre os filtros e a galeria */
+}
+
+
+.filtros {
+    flex-basis: 25%; /* Define a largura da coluna de filtros */
+    background-color: #f0f4ff; /* Fundo azul claro para a área de filtros */
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content; /* A altura se ajusta ao conteúdo */
+}
+
+.filtros h3 {
+    margin-top: 0;
+    color: #355092;
+    font-size: 1.2rem;
+}
+
+.grupo-filtro {
+    margin-bottom: 15px;
+}
+
+.grupo-filtro label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: 500;
+}
+
+.grupo-filtro select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 0.9rem;
+}
+
+/* --- Galeria de Pets (Direita) --- */
+.galeria-pets {
+    flex-basis: 75%; /* Define a largura da galeria de pets */
+}
+
+.titulo-galeria {
+    color: #355092; /* Cor azul escura para o título */
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.cards-container {
+    display: grid;
+    /* Cria um grid responsivo: 3 colunas em telas grandes, 2 em médias e 1 em pequenas */
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px; /* Espaçamento entre os cards */
+}
+
+.pet-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que a imagem não ultrapasse as bordas arredondadas */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.pet-card img {
+    width: 100%;
+    height: 180px; /* Altura fixa para a imagem */
+    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+}
+
+.pet-info {
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1; /* Faz com que esta área cresça para preencher o espaço */
+}
+
+.pet-info h3 {
+    margin: 0 0 5px 0;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.pet-info p {
+    margin: 0 0 15px 0;
+    font-size: 0.85rem;
+    color: #666;
+    flex-grow: 1;
+}
+
+.pet-info .botao {
+    width: 80%; /* Botão com largura proporcional */
+    padding: 12px;
+}
+
+/* --- Media Queries para Responsividade --- */
+@media screen and (max-width: 768px) {
+    .conteudo-adocao {
+        flex-direction: column; /* Coloca os filtros em cima da galeria */
+    }
+
+    .filtros, .galeria-pets {
+        flex-basis: 100%; /* Ocupa a largura total */
+    }
+
+    .cards-container {
+        /* Garante 2 colunas em telas de tablet */
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AniMar - Adote um Pet</title>
+    <link rel="stylesheet" href="./css/estiloGeral.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/adote.css" />
+
+    <link rel="icon" type="image/png" href="./img/logotipo.png">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="area-header">
+                <div class="area-img">
+                    <img src="./img/logotipo.png" alt="Logotipo AniMar" />
+                </div>
+                <nav class="menu">
+                    <span class="material-symbols-outlined" id="sair">
+                        close
+                    </span>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="adote.html">Adote um pet</a></li>
+                        <li><a href="index.html">Ongs e serviços</a></li>
+                        <li><a href="index.html">Proteção aos animais</a></li>
+                        <li><a href="index.html">Cuidado com seu pet</a></li>
+                    </ul>
+                </nav>
+                <div class="menu-hamburguer">
+                    <span class="material-symbols-outlined" id="hamburguer">
+                        menu
+                    </span>
+                </div>
+            </div>
+        </header>
+
+        <div class="corpo">
+            <main class="conteudo-adocao">
+                <aside class="filtros">
+                    <h3>Filtrar por:</h3>
+                    <div class="grupo-filtro">
+                        <label for="especie">Espécie</label>
+                        <select id="especie" name="especie">
+                            <option value="">Nada selecionado</option>
+                            <option value="cachorro">Cachorro</option>
+                            <option value="gato">Gato</option>
+                        </select>
+                    </div>
+                    <div class="grupo-filtro">
+                        <label for="raca">Raça</label>
+                        <select id="raca" name="raca">
+                            <option value="">Nada selecionado</option>
+                            <option value="pinscher">Pinscher</option>
+                            <option value="bulldog">Bulldog</option>
+                            <option value="basenji">Basenji</option>
+                            <option value="siames">Siamês</option>
+                            <option value="vira-lata">Vira-lata</option>
+                        </select>
+                    </div>
+                    <div class="grupo-filtro">
+                        <label for="porte">Porte</label>
+                        <select id="porte" name="porte">
+                            <option value="">Nada selecionado</option>
+                            <option value="pequeno">Pequeno</option>
+                            <option value="medio">Médio</option>
+                            <option value="grande">Grande</option>
+                        </select>
+                    </div>
+                    <div class="grupo-filtro">
+                        <label for="sexo">Sexo</label>
+                        <select id="sexo" name="sexo">
+                            <option value="">Nada selecionado</option>
+                            <option value="macho">Macho</option>
+                            <option value="femea">Fêmea</option>
+                        </select>
+                    </div>
+                    <div class="grupo-filtro">
+                        <label for="bairro">Bairro</label>
+                        <select id="bairro" name="bairro">
+                            <option value="">Nada selecionado</option>
+                            <option value="gonzaga">Gonzaga</option>
+                            <option value="boqueirao">Boqueirão</option>
+                            <option value="marapé">Marapé</option>
+                        </select>
+                    </div>
+                    <div class="grupo-filtro">
+                        <label for="ong">ONG's</label>
+                        <select id="ong" name="ong">
+                            <option value="">Nada selecionado</option>
+                            <option value="arca-de-noe">Arca de Noé</option>
+                            <option value="amigos-do-pelo">Amigos do Pelo</option>
+                        </select>
+                    </div>
+                </aside>
+
+                <section class="galeria-pets">
+                    <h2 class="titulo-galeria">Disponíveis para adoção</h2>
+                    <div class="cards-container">
+                        <div class="pet-card">
+                            <img src="https://images.pexels.com/photos/4588035/pexels-photo-4588035.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Foto do Pinscher">
+                            <div class="pet-info">
+                                <h3>Pinscher</h3>
+                                <p>Macho, 2 kilos, 3 anos, ONG Arca de Noé.</p>
+                                <button class="botao">Vou Adotar</button>
+                            </div>
+                        </div>
+                        <div class="pet-card">
+                            <img src="https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Foto do Bulldog">
+                            <div class="pet-info">
+                                <h3>Bulldog</h3>
+                                <p>Fêmea, 8 kilos, 5 anos, ONG Arca de Noé.</p>
+                                <button class="botao">Vou Adotar</button>
+                            </div>
+                        </div>
+                        <div class="pet-card">
+                            <img src="https://images.pexels.com/photos/1056252/pexels-photo-1056252.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Foto do Basenji">
+                            <div class="pet-info">
+                                <h3>Basenji</h3>
+                                <p>Fêmea, 5 kilos, 2 anos, ONG Arca de Noé.</p>
+                                <button class="botao">Vou Adotar</button>
+                            </div>
+                        </div>
+                        <div class="pet-card">
+                            <img src="https://images.pexels.com/photos/179221/pexels-photo-179221.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Foto do Siamês">
+                            <div class="pet-info">
+                                <h3>Siamês</h3>
+                                <p>Macho, 2 kilos, 1 ano, ONG Arca de Noé.</p>
+                                <button class="botao">Vou Adotar</button>
+                            </div>
+                        </div>
+                        <div class="pet-card">
+                            <img src="https://images.pexels.com/photos/257540/pexels-photo-257540.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Foto do Vira-lata">
+                            <div class="pet-info">
+                                <h3>Vira-lata</h3>
+                                <p>Fêmea, 4 kilos, 2 anos, ONG Arca de Noé.</p>
+                                <button class="botao">Vou Adotar</button>
+                            </div>
+                        </div>
+                        <div class="pet-card">
+                            <img src="https://images.pexels.com/photos/2607544/pexels-photo-2607544.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Foto do Cairn Terrier">
+                            <div class="pet-info">
+                                <h3>Cairn Terrier</h3>
+                                <p>Fêmea, 3 kilos, 4 anos, ONG Arca de Noé.</p>
+                                <button class="botao">Vou Adotar</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <footer>
+            <div class="area-footer">
+                <div class="area-img">
+                    <img src="./img/logotipo.png" alt="Logotipo AniMar" />
+                </div>
+                <p>&copy;Todos os direitos reservados</p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
